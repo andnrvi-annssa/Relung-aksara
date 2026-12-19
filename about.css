@@ -1,0 +1,14 @@
+.about { max-width: 760px; }
+.about__head { display: flex; align-items: center; gap: 36px; margin-bottom: 40px; }
+.about__portrait { flex: 0 0 200px; color: var(--espresso); }
+:root[data-theme='dark'] .about__portrait { color: var(--rose); }
+.about__svg { width: 100%; height: auto; }
+.about__head h1 { font-size: clamp(2rem, 4.6vw, 3rem); }
+.about__role { margin: 8px 0 0; font: italic 1.3rem var(--f-title); color: var(--muted); }
+.about__body { background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow); padding: clamp(26px, 5vw, 52px); }
+.about__body h2 { font-size: 1.5rem; margin-bottom: 22px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.about__body p { margin: 0 0 1.3em; font-size: 1.08rem; line-height: 1.9; }
+.about__first::first-letter { font: 600 3.2rem/.9 var(--f-display); float: left; padding: 6px 10px 0 0; color: var(--accent); }
+.about__last { margin: 2em 0 0 !important; padding-left: 20px; border-left: 3px solid var(--ornament); font-style: italic; font-family: var(--f-title); font-size: 1.35rem !important; }
+.about__cta { text-align: center; margin-top: 36px; }
+@media (max-width: 640px) { .about__head { flex-direction: column; text-align: center; gap: 16px; } .about__portrait { flex-basis: auto; width: 150px; } }

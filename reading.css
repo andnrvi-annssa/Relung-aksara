@@ -1,0 +1,28 @@
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; background: transparent; }
+.progress__bar { height: 100%; background: var(--accent); transition: width .1s linear; }
+.reading { max-width: 700px; margin: 0 auto; padding: 40px 22px 0; }
+.back { display: inline-flex; align-items: center; gap: 6px; font: 500 .84rem var(--f-ui); color: var(--muted); }
+.back:hover { color: var(--accent); }
+.reading__head { text-align: center; margin: 28px 0 8px; }
+.reading__type { margin: 0 0 8px; font: 500 .78rem var(--f-ui); color: var(--accent); letter-spacing: .08em; }
+.reading__head h1 { font-family: var(--f-title); font-weight: 600; font-size: clamp(2.2rem, 6vw, 3.4rem); }
+.reading__tools { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.orn { display: flex; justify-content: center; margin: 30px 0 8px; }
+.orn span { width: 90px; height: 1px; background: var(--ornament); position: relative; }
+.orn span::after { content: '❦'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -52%); background: var(--bg); padding: 0 10px; color: var(--ornament); font-size: 1rem; }
+.orn--end { margin: 40px 0 30px; }
+.reading__text { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: clamp(28px, 6vw, 56px); box-shadow: var(--shadow); font-family: var(--f-read); color: var(--text); }
+.reading__text p { margin: 0; }
+.is-poem { font-size: 1.14rem; line-height: 1.95; }
+.is-poem p { white-space: pre-wrap; margin-bottom: 1.9em; overflow-wrap: anywhere; }
+.is-poem p:last-child { margin-bottom: 0; }
+.is-story { font-size: 1.1rem; line-height: 1.9; }
+.is-story p { white-space: pre-line; margin-bottom: 1.2em; }
+.is-story p:last-child { margin-bottom: 0; }
+.is-story p:first-child::first-letter { font: 600 3.3rem/.9 var(--f-display); float: left; padding: 6px 10px 0 0; color: var(--accent); }
+.reading__nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pn { display: flex; align-items: center; gap: 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); transition: border-color .25s, transform .25s; font: 600 1.15rem var(--f-title); }
+.pn small { display: block; font: 400 .72rem var(--f-ui); color: var(--muted); }
+.pn:hover { border-color: var(--accent); transform: translateY(-2px); }
+.pn--next { justify-content: flex-end; text-align: right; }
+@media (max-width: 520px) { .reading__nav { grid-template-columns: 1fr; } }
